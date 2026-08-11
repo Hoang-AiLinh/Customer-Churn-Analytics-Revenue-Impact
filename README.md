@@ -1,51 +1,49 @@
 # Customer Churn Analytics & Revenue Impact
 
-**Người thực hiện:** Nguyễn Hoàng Ái Linh | **Portfolio Project** | Telecommunications Analytics
+A Power BI project analyzing **customer churn and revenue impact** in the telecommunications industry using the IBM Telco Customer Churn dataset.
 
-## 📖 Giới thiệu
+## Overview
 
-Dashboard phân tích tỷ lệ churn khách hàng và tác động doanh thu trong ngành viễn thông. Dự án sử dụng Power BI để trực quan hóa dữ liệu 7,043 khách hàng telco, phân tích các yếu tố ảnh hưởng đến customer churn và đưa ra insights hỗ trợ quyết định kinh doanh.
+The dashboard analyzes **7,043 customers** to identify churn patterns, customer risk factors, and potential revenue impact.
 
-## 🛠️ Công nghệ
+## Tech Stack
 
-- **Power BI** - Data Visualization & Dashboard Design
-- **Data Processing** - Data Cleaning, Transformation
-- **Business Intelligence** - KPI Metrics, Reporting
+* Power BI
+* Data Cleaning & Transformation
+* Business Intelligence
+* Data Visualization
 
-## 📊 Nguồn dữ liệu
+## Key Analysis
 
-- **Dataset:** [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) (IBM/Kaggle)
-- **Records:** 7,043 khách hàng | **Features:** 21 cột
-- **Nội dung:** Demographics, Services, Account info, Churn status
+* Customer churn rate
+* Churn drivers and risk factors
+* Customer segmentation
+* Revenue impact analysis
+* Retention opportunities
 
-## 📂 Cấu trúc dự án
+## Dataset
 
-```
-Customer-Churn-Analytics-Revenue-Impact/
-│
-├── README.md                                 # Tài liệu dự án
-├── customer_churn_analysis_dashboard.png     # Preview dashboard
+**Telco Customer Churn – IBM/Kaggle**
+
+* 7,043 customers
+* 21 features
+* Demographics, services, account information, and churn status
+
+## Project Structure
+
+```text
+├── README.md
+├── customer_churn_analysis_dashboard.png
 └── data/
-    └── WA_Fn-UseC_-Telco-Customer-Churn.csv # Dataset
+    └── WA_Fn-UseC_-Telco-Customer-Churn.csv
 ```
 
-## 📊 Dashboard Preview
+## Dashboard Preview
 
-![Customer Churn Analysis Dashboard](customer_churn_analysis_dashboard.png)
+![Customer Churn Dashboard](customer_churn_analysis_dashboard.png)
 
-**Phân tích chính:**
-- Tỷ lệ churn rate và xu hướng theo thời gian
-- Các yếu tố ảnh hưởng đến customer churn
-- Customer segmentation và risk analysis
-- Revenue impact từ customer churn
-- Khuyến nghị để giảm churn và tối ưu revenue
+## Author
 
+**Nguyen Hoang Ai Linh**
 
-## 🚀 Cách sử dụng
-
-1. Clone repository
-2. Cài đặt [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (miễn phí)
-3. Import dataset từ folder `data/` hoặc mở file .pbix (nếu có)
-
-
-**Tags:** `#DataAnalytics` `#PowerBI` `#BusinessIntelligence` `#CustomerChurn` `#DataVisualization`
+`Power BI` · `Data Analytics` · `Customer Churn` · `Business Intelligence`
